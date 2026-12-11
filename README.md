@@ -53,7 +53,7 @@ This project is released **completely free** to foster deep reading, quiet refle
 
 * **Free PDF Edition (English):** [Download `TheArchitectoftheWorld2026.pdf`](https://github.com/thearchitectoftheworld2026/thearchitectoftheworld2026/raw/main/TheArchitectoftheWorld2026.pdf)
 * **English Markdown Edition:** [`Architect_of_the_World_2026_EN-v2.md`](Architect_of_the_World_2026_EN-v2.md)
-* **Original Edition (Persian PDF):** [`memarjahan2026.pdf`]([https://github.com/MemarJahan2026/raw/main/memarjahan2026.pdf](https://github.com/MemarJahan2026/MemarJahan2026/raw/main/MemarJahan2026.pdf))
+* **Original Edition (Persian PDF):** [`memarjahan2026.pdf`](https://github.com/MemarJahan2026/MemarJahan2026/raw/main/MemarJahan2026.pdf))
 
 ---
 
